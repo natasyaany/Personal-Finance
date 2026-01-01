@@ -1,0 +1,25 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "uas-abp-8175d",
+          "appId": "1:51428152322:android:04965b18eda1b007ca831b",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "uas-abp-8175d",
+          "configurations": {
+            "android": "1:51428152322:android:04965b18eda1b007ca831b",
+            "ios": "1:51428152322:ios:b8a0bd408ab7f1fdca831b",
+            "macos": "1:51428152322:ios:b8a0bd408ab7f1fdca831b",
+            "web": "1:51428152322:web:5820c232fe5b5a5bca831b",
+            "windows": "1:51428152322:web:98214dd21805c05cca831b"
+          }
+        }
+      }
+    }
+  }
+}
